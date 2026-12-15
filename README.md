@@ -41,6 +41,10 @@ He elegido este caso porque en las anteriores PEC he trabajado sobre la evoluci�
 
 #### Análisis de la hibridación desde la perspectiva de Manovich
 
+![Fotografía dentro del videojuego Viewfinder](https://thunderfulgames.com/wp-content/uploads/2022/12/VF_Screenshot_01_1920x1080.jpg)
+
+*Figura 1. Incorporación de una fotografía al entorno virtual. Fuente: [Thunderful Games](https://thunderfulgames.com/games/viewfinder/).*
+
 Tradicionalmente, la fotografía ha servido para representar la realidad y conservar determinados momentos. Sin embargo, en Viewfinder esta función cambia considerablemente, ya que las fotografías permiten transformar el propio entorno del videojuego.
 
 Imaginemos que nuestro personaje necesita llegar a una plataforma situada al otro lado de un precipicio. Si disponemos de una fotografía que contiene una estructura adecuada, podemos colocarla delante de nosotros y utilizarla para crear un camino. La imagen deja de ser una simple representación visual para convertirse en una parte del escenario con la que podemos interactuar.
@@ -60,6 +64,11 @@ El jugador debe pensar tanto en lo que representa la imagen como en las posibili
 Esta combinación genera una experiencia que difícilmente podría existir mediante los medios tradicionales por separado.
 
 #### Reflexión personal
+
+
+![Integración de diferentes medios gráficos en Viewfinder](https://thunderfulgames.com/wp-content/uploads/2022/12/VF_Screenshot_02_1920x1080.jpg)
+
+*Figura 2. Integración de diferentes estilos gráficos en un entorno tridimensional. Fuente: [Thunderful Games](https://thunderfulgames.com/games/viewfinder/).*
 
 Lo que más me llama la atención de Viewfinder es la manera en que transforma nuestra relación con las imágenes. En las anteriores PEC analicé Picasa y Google Fotos, dos herramientas que permiten almacenar, organizar y modificar fotografías.
 
@@ -90,6 +99,10 @@ He elegido este caso porque está relacionado con diferentes disciplinas del gra
 
 #### Análisis de la hibridación desde la perspectiva de Manovich
 
+![Interfaz de Procreate Dreams](https://cdn.sanity.io/images/skm640rd/production/bf67481963abd29b6b4b7346c176eb68e830cf5e-2000x1334.jpg)
+
+*Figura 3. Integración de la animación digital y la edición audiovisual mediante una interfaz táctil. Fuente: [Procreate (2023)](https://procreate.com/insight/2023/procreate-dreams).*
+
 Antes de la aparición de las herramientas digitales, la creación de una animación tradicional requería elaborar numerosos dibujos para representar una secuencia de movimiento. Posteriormente, estos dibujos debían organizarse y combinarse para producir una imagen animada.
 
 Procreate Dreams conserva esta técnica mediante su herramienta Flipbook, pero también permite utilizar métodos de animación digital que facilitan la creación de movimientos y su posterior modificación.
@@ -111,6 +124,10 @@ Esta integración modifica la manera de crear una obra. El usuario puede experim
 Esto permite relacionar la aplicación con la idea del ordenador como metamedio, capaz de reunir y ampliar las posibilidades de los medios existentes mediante el software (Manovich, 2013).
 
 #### Reflexión personal
+
+![Herramienta Flipbook de Procreate Dreams](https://cdn.sanity.io/images/skm640rd/production/d823af27f4c23e03d1b71acb9104ec3261f2dbcd-2000x1334.jpg)
+
+*Figura 4. Animación fotograma a fotograma mediante la herramienta Flipbook. Fuente: [Procreate (2023)](https://procreate.com/insight/2023/procreate-dreams).*
 
 Como estudiante del grado de Multimedia, considero especialmente interesante la posibilidad de combinar diferentes disciplinas creativas dentro de una misma herramienta.
 
