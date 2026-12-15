@@ -160,19 +160,21 @@ En conclusión, la evolución del software no consiste únicamente en mejorar la
 
 ## Referencias bibliográficas
 
-- Foster, G. (2023) 'Redefine la realidad desde tu punto de vista en Viewfinder, ya disponible', *PlayStation.Blog*, 19 de julio. Disponible en: https://blog.es.playstation.com/2023/07/19/redefine-la-realidad-desde-tu-punto-de-vista-en-viewfinder-ya-disponible/
+- Foster, G. (2023) 'Redefine la realidad desde tu punto de vista en Viewfinder, ya disponible', *PlayStation.Blog*, 19 de julio. Disponible en: https://blog.es.playstation.com/?p=245918 (Consulta: 15 de diciembre de 2026).
 
-- Manovich, L. (2007) 'Deep Remixability', *Artifact*, 1(2). Disponible en: https://doi.org/10.1080/17493460701206751
+- Manovich, L. (2007) 'Deep Remixability', *Artifact*, 1(2), pp. 76-84. Disponible en: https://doi.org/10.1080/17493460701206751
 
 - Manovich, L. (2013) *El software toma el mando*. Barcelona: Editorial UOC.
 
-- OpenAI (2026) *ChatGPT* [Herramienta de inteligencia artificial generativa]. Disponible en: https://chatgpt.com/
+- OpenAI (2026) *ChatGPT* [Herramienta de inteligencia artificial generativa]. Disponible en: https://chatgpt.com/ (Consulta: 15 de diciembre de 2026).
 
-- Procreate (2023) 'Procreate Dreams arrives on the App Store'. Disponible en: https://procreate.com/insight/2023/procreate-dreams
+- Procreate (2023) 'Procreate Dreams arrives on the App Store'. Disponible en: https://procreate.com/insight/2023/procreate-dreams (Consulta: 15 de diciembre de 2026).
 
-- Procreate (s. f.) 'Keyframes and Performing', *Procreate Dreams Handbook*. Disponible en: https://help.procreate.com/dreams/handbook/keyframes-and-performing
+- Procreate (s. f.) 'Keyframes and Performing', *Procreate Dreams Handbook*. Disponible en: https://help.procreate.com/dreams/handbook/keyframes-and-performing (Consulta: 15 de diciembre de 2026).
 
-- Sad Owl Studios (2023) *Viewfinder*. Steam. Disponible en: https://store.steampowered.com/app/1382070/Viewfinder/
+- Sad Owl Studios (2023) *Viewfinder* [Videojuego]. Thunderful Publishing. Disponible en: https://store.steampowered.com/app/1382070/Viewfinder/ (Consulta: 15 de diciembre de 2026).
+
+- Thunderful Games (s. f.) *Viewfinder* [Imágenes promocionales]. Disponible en: https://thunderfulgames.com/games/viewfinder/ (Consulta: 15 de diciembre de 2026).
 
 ---
 
