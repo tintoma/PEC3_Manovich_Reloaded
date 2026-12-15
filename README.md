@@ -180,19 +180,25 @@ En conclusión, la evolución del software no consiste únicamente en mejorar la
 
 ## Declaración de uso de inteligencia artificial
 
-Para la elaboración de esta PEC se ha utilizado ChatGPT, herramienta de inteligencia artificial desarrollada por OpenAI, como apoyo en la selección de los casos de hibridación, la búsqueda de documentación, la organización del contenido, la elaboración de borradores de los textos, la preparación de las referencias bibliográficas y la utilización del lenguaje Markdown (OpenAI, 2026).
+Para la elaboración de esta PEC se ha utilizado ChatGPT, herramienta de inteligencia artificial generativa desarrollada por OpenAI, como apoyo en la selección de los casos de hibridación, la búsqueda de fuentes documentales y recursos multimedia, la organización del contenido, la elaboración de borradores, la preparación de las referencias bibliográficas y la utilización del lenguaje Markdown (OpenAI, 2026).
+
+Los borradores generados han servido como punto de partida para la posterior revisión, modificación y aportación de reflexiones personales por parte del autor.
 
 ---
 
 ## Licencia
 
+[![Licencia Creative Commons CC BY-SA 4.0](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/)
+
+© 2026 César Alejandro López Hernández.
+
 El contenido original de este ensayo se comparte bajo la licencia Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
 
-Esta licencia permite compartir y adaptar el contenido siempre que se reconozca su autoría y las obras derivadas se distribuyan bajo la misma licencia.
+Esta licencia permite compartir y adaptar el contenido, siempre que se reconozca su autoría, se indiquen las modificaciones realizadas y se mantenga la misma licencia en las obras derivadas.
 
-Las imágenes, vídeos, marcas comerciales y demás recursos pertenecientes a terceros conservan sus correspondientes derechos de autor.
+Las imágenes, vídeos, marcas comerciales y demás recursos pertenecientes a terceros quedan excluidos de esta licencia y conservan sus correspondientes derechos de autor.
 
-[Consultar licencia Creative Commons CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+[Consultar licencia Creative Commons CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 ---
 
