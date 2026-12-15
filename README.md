@@ -25,13 +25,22 @@
 
 ## Introducción
 
+
 ## Caso 1: Viewfinder
 
-### Presentación del caso
+### Cuando la fotografía se convierte en una realidad interactiva
 
-### Análisis de la hibridación
+#### Presentación del caso
 
-### Reflexión personal
+#### Análisis de la hibridación desde la perspectiva de Manovich
+
+#### Remezclabilidad profunda
+
+#### Reflexión personal
+
+#### Recursos multimedia
+
+- [Viewfinder - Página de Steam](https://store.steampowered.com/app/1382070/Viewfinder/)
 
 ---
 
