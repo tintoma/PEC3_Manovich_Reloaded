@@ -179,7 +179,7 @@ En conclusión, la evolución del software no consiste únicamente en mejorar la
 
 ## Declaración de uso de inteligencia artificial
 
-Para la realización de esta PEC he utilizado ChatGPT (OpenAI, 2026) como herramienta de apoyo en la búsqueda de información, la selección de los casos de hibridación y la revisión de las referencias bibliográficas. También me ha servido de ayuda para familiarizarme con el lenguaje Markdown y la presentación del contenido en GitHub.
+Para la realización de esta PEC he utilizado ChatGPT (OpenAI, 2026) Como ayuda durante la elaboración del trabajo en la búsqueda de información, la selección de los casos de hibridación y la revisión de las referencias bibliográficas. También me ha servido de ayuda para familiarizarme con el lenguaje Markdown y la presentación del contenido en GitHub.
 
 ---
 
