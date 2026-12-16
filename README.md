@@ -65,8 +65,7 @@ Esta combinación genera una experiencia que difícilmente podría existir media
 
 #### Reflexión personal
 
-
-![Integración de diferentes medios gráficos en Viewfinder](https://thunderfulgames.com/wp-content/uploads/2022/12/VF_Screenshot_02_1920x1080.jpg)
+![Integración de diferentes medios gráficos en Viewfinder](viewfinder-02.jpg)
 
 *Figura 2. Integración de diferentes estilos gráficos en un entorno tridimensional. Fuente: [Thunderful Games](https://thunderfulgames.com/games/viewfinder/).*
 
